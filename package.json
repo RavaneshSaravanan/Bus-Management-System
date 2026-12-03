@@ -1,0 +1,13 @@
+{
+  "name": "bus-management-system",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Bus Management & Gate Entry Tracking System with Role-Based Authentication and QR Scanner",
+  "scripts": {
+    "server": "npm --prefix Back-end run dev",
+    "client": "npm --prefix Front-end run dev",
+    "seed": "npm --prefix Back-end run seed",
+    "test": "npm --prefix Back-end test",
+    "build": "npm --prefix Front-end run build"
+  }
+}
